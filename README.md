@@ -7,9 +7,7 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/ag101454">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=25&duration=2300&pause=700&color=00F0FF&center=true&vCenter=true&width=800&lines=INITIALIZING+NEURAL+INTERFACE...;BUILDING+INTERACTIVE+REACT+APPS;DESIGNING+CYBER+UI+%2F+UX+EXPERIENCES;AG101454+%2F%2F+ACCESS+GRANTED" alt="Cyber Typing SVG" />
-  </a>
+
 </div>
 
 <br/>
